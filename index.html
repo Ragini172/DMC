@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience premium dining at Dyomore Cafe, Patisserie & Restro Bar in Moradabad. Exquisite multicuisine menu, artisan desserts, handcrafted beverages, and luxury ambiance.">
+    <meta name="keywords" content="Dyomore Cafe Moradabad, Luxury Restaurant Moradabad, Best Patisserie Moradabad, Restro Bar Moradabad, Fine Dining, Ram Ganga Vihar Restaurant">
+    <title>DYOMORE CAFE, PATISSERIE & RESTRO BAR | Luxury Dining in Moradabad</title>
+    
+    <meta property="og:title" content="DYOMORE CAFE, PATISSERIE & RESTRO BAR">
+    <meta property="og:description" content="Where Every Bite Becomes a Memory. Premium cafe, patisserie, and restro bar in Moradabad.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://www.instagram.com/dyomore_moradabad/?hl=en">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "DYOMORE CAFE, PATISSERIE & RESTRO BAR",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200",
+      "telephon": "07060193634",
+      "url": "https://www.instagram.com/dyomore_moradabad/?hl=en",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "HC 14, Ashiyana Colony, Tilokpur, Ram Ganga Vihar Phase 2",
+        "addressLocality": "Moradabad",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "244105",
+        "addressCountry": "IN"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "12:00",
+        "closes": "00:00"
+      },
+      "priceRange": "$$$"
+    }
+    </script>
+
+    <style>
+        /* CSS Reset & Variables */
+        :root {
+            --bg-dark: #0B0806;
+            --bg-card: rgba(22, 17, 14, 0.7);
+            --gold: #D4AF37;
+            --gold-light: #F3E5AB;
+            --cream: #F5EFEB;
+            --text-muted: #A8A29E;
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--cream);
+            font-family: var(--font-sans);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-dark);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 4px;
+        }
+
+        /* Typography Utilities */
+        h1, h2, h3, h4, .serif {
+            font-family: var(--font-serif);
+            letter-spacing: 1px;
+        }
+
+        .gold-text { color: var(--gold); }
+        
+        /* Preloader */
+        #preloader {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--bg-dark);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.5s ease;
+        }
+        .loader-logo {
+            font-size: 2.5rem;
+            color: var(--gold);
+            font-family: var(--font-serif);
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite ease-in-out;
+        }
+        .loader-bar {
+            width: 150px; height: 2px;
+            background: rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        .loader-progress {
+            position: absolute; width: 0; height: 100%;
+            background: var(--gold);
+            animation: load 1.5s infinite ease-in-out;
+        }
+        @keyframes pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+        @keyframes load { 0% { left: -100%; width: 100%; } 100% { left: 100%; width: 100%; } }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+            background: transparent;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.05);
+        }
+        header.sticky {
+            background: rgba(11, 8, 6, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--cream);
+            text-decoration: none;
+            letter-spacing: 2px;
+            display: flex;
+            flex-direction: column;
+        }
+        .logo span {
+            font-size: 0.7rem;
+            font-family: var(--font-sans);
+            letter-spacing: 4px;
+            color: var(--gold);
+            text-transform: uppercase;
+        }
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        .nav-link {
+            color: var(--cream);
+            text-decoration: none;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute; bottom: 0; left: 0; width: 0; height: 1px;
+            background: var(--gold);
+            transition: var(--transition);
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+        .nav-link:hover { color: var(--gold); }
+        .hamburger { display: none; cursor: pointer; color: var(--cream); font-size: 1.5rem; }
+
+        /* Hero Section */
+        #home {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(11,8,6,1)), url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=1920') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 0 20px;
+        }
+        .hero-content h1 {
+            font-size: 4.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            background: linear-gradient(to right, var(--cream), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-content p {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-style: italic;
+            color: var(--gold);
+            margin-bottom: 40px;
+        }
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .btn {
+            padding: 14px 32px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            border-radius: 0;
+            transition: var(--transition);
+            cursor: pointer;
+            display: inline-block;
+        }
+        .btn-primary {
+            background: var(--gold);
+            color: var(--bg-dark);
+            border: 1px solid var(--gold);
+        }
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--gold);
+            box-shadow: 0 0 20px rgba(212,175,55,0.4);
+        }
+        .btn-secondary {
+            background: transparent;
+            color: var(--cream);
+            border: 1px solid rgba(245,239,235,0.3);
+        }
+        .btn-secondary:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+        .scroll-indicator {
+            position: absolute; bottom: 30px; left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translate(-50%, 0); } 40% { transform: translate(-50%, -10px); } 60% { transform: translate(-50%, -5px); } }
+
+        /* Section Layouts */
+        section {
+            padding: 100px 20px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-header span {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            color: var(--gold);
+            letter-spacing: 3px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .section-header h2 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        .section-header h2::after {
+            content: '';
+            position: absolute; bottom: 0; left: 25%; width: 50%; height: 1px;
+            background: var(--gold);
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .about-text h3 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--gold-light);
+        }
+        .about-text p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+        .about-img-container {
+            position: relative;
+        }
+        .about-img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border: 1px solid rgba(212,175,55,0.2);
+            padding: 15px;
+            background: var(--bg-card);
+        }
+        .about-badge {
+            position: absolute;
+            bottom: -20px; left: -20px;
+            background: var(--gold);
+            color: var(--bg-dark);
+            padding: 20px;
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        /* Menu Section */
+        .menu-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+        .tab-btn {
+            background: var(--bg-card);
+            border: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+            padding: 10px 24px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .tab-btn:hover, .tab-btn.active {
+            background: var(--gold);
+            color: var(--bg-dark);
+            border-color: var(--gold);
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .menu-category-section {
+            display: none;
+        }
+        .menu-category-section.active {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            grid-column: span 2;
+            animation: fadeIn 0.6s ease forwards;
+        }
+        .menu-item-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(212,175,55,0.05);
+            padding: 25px;
+            transition: var(--transition);
+            backdrop-filter: blur(5px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .menu-item-card:hover {
+            border-color: rgba(212,175,55,0.3);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        .menu-item-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+            gap: 15px;
+        }
+        .menu-item-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--cream);
+        }
+        .menu-item-dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted rgba(245,239,235,0.2);
+        }
+        .menu-item-price {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            color: var(--gold);
+            font-weight: 700;
+        }
+        .menu-item-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+        .veg-icon, .nonveg-icon {
+            font-size: 0.75rem;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        .veg-icon { color: #2e7d32; }
+        .nonveg-icon { color: #c62828; }
+        .tax-note {
+            grid-column: span 2;
+            text-align: right;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 15px;
+        }
+
+        /* Gallery Section */
+        .gallery-grid {
+            columns: 4 250px;
+            column-gap: 20px;
+        }
+        .gallery-item {
+            margin-bottom: 20px;
+            break-inside: avoid;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(212,175,55,0.1);
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .gallery-item img {
+            width: 100%;
+            display: block;
+            transition: var(--transition);
+        }
+        .gallery-overlay {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(11, 8, 6, 0.8);
+            display: flex; justify-content: center; align-items: center;
+            opacity: 0; transition: var(--transition);
+        }
+        .gallery-overlay i { font-size: 2rem; color: var(--gold); }
+        .gallery-item:hover img { transform: scale(1.08); }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+
+        /* Lightbox Layout */
+        .lightbox {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.9); z-index: 2000;
+            display: none; justify-content: center; align-items: center;
+        }
+        .lightbox img { max-width: 90%; max-height: 80%; border: 2px solid var(--gold); }
+        .lightbox-close { position: absolute; top: 30px; right: 30px; color: var(--cream); font-size: 2rem; cursor: pointer; }
+
+        /* Reviews Section */
+        .reviews-wrapper {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        .review-carousel {
+            display: flex;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .review-slide {
+            min-width: 100%;
+            box-sizing: border-box;
+            padding: 40px;
+            background: var(--bg-card);
+            border: 1px solid rgba(212,175,55,0.1);
+            text-align: center;
+            backdrop-filter: blur(5px);
+        }
+        .review-avatar {
+            width: 85px; height: 85px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: 2px solid var(--gold);
+            object-fit: cover;
+            background: #221a14;
+            display: flex; justify-content: center; align-items: center;
+            font-size: 1.8rem; color: var(--gold-light);
+        }
+        .stars { color: var(--gold); margin-bottom: 15px; font-size: 0.9rem; }
+        .review-text { font-family: var(--font-serif); font-size: 1.4rem; font-style: italic; color: var(--cream); margin-bottom: 20px; }
+        .review-author { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); }
+        .carousel-dots { display: flex; justify-content: center; gap: 10px; margin-top: 30px; }
+        .dot { width: 8px; height: 8px; background: rgba(245,239,235,0.2); border-radius: 50%; cursor: pointer; transition: var(--transition); }
+        .dot.active { background: var(--gold); width: 24px; border-radius: 4px; }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 50px;
+        }
+        .info-panel {
+            background: var(--bg-card);
+            padding: 40px;
+            border: 1px solid rgba(212,175,55,0.05);
+            display: flex; flex-direction: column; justify-content: space-between;
+        }
+        .info-block { margin-bottom: 30px; }
+        .info-block h4 { font-size: 1.2rem; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; letter-spacing: 1px;}
+        .info-block p { color: var(--text-muted); font-size: 1rem; }
+        .map-container {
+            width: 100%; height: 100%; min-height: 400px;
+            border: 1px solid rgba(212,175,55,0.1);
+        }
+        .map-container iframe { width: 100%; height: 100%; min-height: 400px; border: 0; filter: grayscale(0.9) invert(0.9) contrast(1.2); }
+
+        /* Footer */
+        footer {
+            background: #060403;
+            padding: 80px 20px 30px;
+            border-top: 1px solid rgba(212,175,55,0.1);
+        }
+        .footer-grid {
+            max-width: 1300px; margin: 0 auto 50px;
+            display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px;
+        }
+        .footer-brand h3 { font-size: 1.8rem; margin-bottom: 15px; letter-spacing: 2px; }
+        .footer-brand p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; }
+        .footer-links h4, .footer-hours h4, .footer-contact h4 {
+            font-size: 1.1rem; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; letter-spacing: 1px;
+        }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a { color: var(--text-muted); text-decoration: none; transition: var(--transition); font-size: 0.95rem; }
+        .footer-links a:hover { color: var(--gold); padding-left: 5px; }
+        .footer-hours p, .footer-contact p { color: var(--text-muted); margin-bottom: 10px; font-size: 0.95rem; }
+        .social-icon {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 40px; height: 40px; background: rgba(245,239,235,0.05);
+            color: var(--cream); text-decoration: none; border-radius: 50%;
+            transition: var(--transition); border: 1px solid rgba(212,175,55,0.1);
+        }
+        .social-icon:hover { background: var(--gold); color: var(--bg-dark); transform: translateY(-3px); }
+        .footer-bottom {
+            max-width: 1300px; margin: 0 auto; padding-top: 30px;
+            border-top: 1px solid rgba(245,239,235,0.05); text-align: center;
+            font-size: 0.85rem; color: var(--text-muted);
+        }
+
+        /* Back to top button */
+        .back-to-top {
+            position: fixed; bottom: 30px; right: 30px;
+            width: 45px; height: 45px; background: var(--gold);
+            color: var(--bg-dark); border-radius: 0; display: flex;
+            justify-content: center; align-items: center; cursor: pointer;
+            opacity: 0; visibility: hidden; transition: var(--transition); z-index: 999;
+        }
+        .back-to-top.visible { opacity: 1; visibility: visible; }
+        .back-to-top:hover { background: var(--cream); transform: translateY(-3px); }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+        .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Responsive Design */
+        @media(max-width: 1024px) {
+            .hero-content h1 { font-size: 3.5rem; }
+            .about-grid, .menu-grid, .menu-category-section.active, .contact-grid { grid-template-columns: 1fr; }
+            .menu-category-section.active { grid-column: span 1; }
+            .tax-note { grid-column: span 1; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .about-img-container { order: -1; }
+            .about-img { height: 350px; }
+        }
+
+        @media(max-width: 768px) {
+            .nav-menu {
+                position: fixed; top: 0; right: -100%; width: 280px; height: 100vh;
+                background: #0f0b08; flex-direction: column; padding: 100px 40px;
+                transition: 0.5s ease; box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+            }
+            .nav-menu.active { right: 0; }
+            .hamburger { display: block; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .hero-content p { font-size: 1.4rem; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .section-header h2 { font-size: 2.2rem; }
+            .review-slide { padding: 20px; }
+            .review-text { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-logo">DYOMORE</div>
+        <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+
+    <header id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                DYOMORE
+                <span>Patisserie & Restro Bar</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" style="max-width:100%; padding:0;">
+        <div class="hero-content">
+            <h1>Dyomore Cafe, Patisserie & Restro Bar</h1>
+            <p>Where Every Bite Becomes a Memory.</p>
+            <div class="btn-group">
+                <a href="#contact" class="btn btn-primary">Reserve Table</a>
+                <a href="#menu" class="btn btn-secondary">View Menu</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section id="about" class="reveal">
+        <div class="section-header">
+            <span>Discover Our Story</span>
+            <h2>About Dyomore</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>A Culinary Oasis in Moradabad</h3>
+                <p>Nestled in the heart of Ram Ganga Vihar, Dyomore Cafe, Patisserie & Restro Bar stands as an emblem of luxury, fine dining, and unparalleled culinary excellence. We fuse artistic pastry-making with an avant-garde global menu and a spirited, upscale lounge experience.</p>
+                <p>Whether you visit us for your morning artisan espresso and delicate flaky croissants, a sophisticated business afternoon lunch, or an elegant dinner paired with handcrafted infusion short options, Dyomore promises a beautiful symphony of flavours and an unmatched premium aesthetic ambiance.</p>
+                <p>Every element of our interior—from the ambient glassmorphism structures to our custom curated acoustic warmth—is designed to make your memorable moments extraordinary.</p>
+                <a href="#menu" class="btn btn-primary" style="margin-top: 15px;">Explore Menu</a>
+            </div>
+            <div class="about-img-container">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&q=80&w=800" alt="Dyomore Restaurant Luxury Interior" class="about-img">
+                <div class="about-badge">ESTD.<br><span class="gold-text">2024</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="reveal">
+        <div class="section-header">
+            <span>Gourmet Selections</span>
+            <h2>Our Menu</h2>
+        </div>
+
+        <div class="menu-tabs">
+            <button class="tab-btn active" onclick="filterMenu('starters')">Starters</button>
+            <button class="tab-btn" onclick="filterMenu('tandoor-main')">Tandoor & Main Course</button>
+            <button class="tab-btn" onclick="filterMenu('asian-curries')">Asian & Sizzlers</button>
+            <button class="tab-btn" onclick="filterMenu('beverages')">Beverages & Shakes</button>
+            <button class="tab-btn" onclick="filterMenu('bar')">Bar Menu</button>
+        </div>
+
+        <div class="menu-grid">
+            
+            <div id="starters" class="menu-category-section active">
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>French Connection Poutin</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹379</span>
+                    </div>
+                    <p class="menu-item-desc">Olives, Cheese, capers, herbs and garlic seasoned American fries.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Tandoori Poutin</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹379</span>
+                    </div>
+                    <p class="menu-item-desc">American fries with Tandoori Spread, Green chilly, and onion.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Naga Chilly Poutin</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹379</span>
+                    </div>
+                    <p class="menu-item-desc">Bhoot Jolokia spice kick with onions, pickles, and parsley.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Pizza Fries</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹389</span>
+                    </div>
+                    <p class="menu-item-desc">Marinara Sauce, mozzarella, fresh basil and sliced olives.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>White Field Poutin</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹399</span>
+                    </div>
+                    <p class="menu-item-desc">Grilled chicken tossed in rich herbs, ranch dressing, onion rings and cheese.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Mushroom Fajita Quesadilla</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                    <p class="menu-item-desc">Charred mushroom with peppers, onions, in a homemade spice mix, & duo of cheese.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Indi Paneer Quesadilla</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                    <p class="menu-item-desc">Perfectly grilled Paneer, sweet American corn, and hints of garlic.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Smokey Chicken Quesadilla</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                    <p class="menu-item-desc">Grilled chicken tossed in chipotle sauce with onions, assorted peppers & string cheese.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Agarwal Ji Burger</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹399</span>
+                    </div>
+                    <p class="menu-item-desc">The legendary Delhi burger with double fried aloo tikki, onion, cucumber, tomato, spicy hari chutney and sweet imli chutney.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Chicken Burger</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹449</span>
+                    </div>
+                    <p class="menu-item-desc">The legendary Delhi style burger with crisp chicken fried tikki, fresh veggies, spicy and sweet dynamic chutneys.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>The G.O.A.T Burger</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹599</span>
+                    </div>
+                    <p class="menu-item-desc">100% gourmet lamb mince, house secret seasoning, cheese, sliced tomato, and sweet caramelized onions.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Plain Nachos</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹249</span>
+                    </div>
+                    <p class="menu-item-desc">Crisp tortilla chips served elegantly with premium white mayo and signature salsa sauce.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Loaded Nachos</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹399</span>
+                    </div>
+                    <p class="menu-item-desc">Crispy Nachos loaded with onion, tomato, jalapenos, melted cheese duo, served with Guacamole, sour cream and homemade salsa.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Garlic Mushroom Dynamite</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹399</span>
+                    </div>
+                    <p class="menu-item-desc">Succulent mushroom buttons tossed with creamy feta, garlic, and structural green chillies.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Jumbo Potato Skins</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹399</span>
+                    </div>
+                    <p class="menu-item-desc">Baked potato structural skins stuffed thoughtfully with English baked beans, red onions & sharp string cheese.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Herbed Falafel & Pickles</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹489</span>
+                    </div>
+                    <p class="menu-item-desc">Traditional green herbed middle-eastern falafel crispies served with smooth rich Hummus & premium house pickles.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Home-Made Mozzarella Cheese Sticks</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹419</span>
+                    </div>
+                    <p class="menu-item-desc">Hand-pulled premium stringy mozzarella sticks served matching with a homecooked rustic Italian marinara sauce.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Home-Made Onion Rings</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹419</span>
+                    </div>
+                    <p class="menu-item-desc">Extra-crisp golden crusted sweet onion rings served alongside a rich house Caesar dressing mix.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Chilli Cheese Toast</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹389</span>
+                    </div>
+                    <p class="menu-item-desc">Classic baseline toasted loaf points smothered in green dynamic chillies and melted cheddar.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Sarojini Nagar Mac & Cheese Pakora</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹499</span>
+                    </div>
+                    <p class="menu-item-desc">Indulgent local twist featuring cheddar and mozzarella macaroni blocks served unique with a rich Makhani cream dip.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Lebanese Chicken Skewers</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹529</span>
+                    </div>
+                    <p class="menu-item-desc">Za'atar & garlic flavoured skewered chicken breasts slow grilled, served over velvety garlic Hummus.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Signature Fish & Chips</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹599</span>
+                    </div>
+                    <p class="menu-item-desc">Crumb fried light crunchy Beer Batter fish fillets paired up with heavy potato wedges and zesty house tartar sauce.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Bruschetta Tomato & Basil</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹319</span>
+                    </div>
+                    <p class="menu-item-desc">Toasted artisan loaf topped fresh with vine-ripened tomatoes, sweet basil, and extra virgin olive oil drizzle.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Bruschetta Balsamic Mushroom & Feta</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹349</span>
+                    </div>
+                    <p class="menu-item-desc">Earth glazed mushrooms reduction cooked down in sweet balsamic vinegar, placed over feta crumble foundation.</p>
+                </div>
+            </div>
+
+            <div id="tandoor-main" class="menu-category-section">
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Paneer Butter Masala</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹529</span>
+                    </div>
+                    <p class="menu-item-desc">Premium paneer cubes slow-simmered in satin smooth tomato gravy finished with unsalted butter.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Kadai Paneer</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹519</span>
+                    </div>
+                    <p class="menu-item-desc">Cottage cheese pieces wok-tossed down with bell peppers, whole pounded spices, and rich tomato-onion base.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Banarasi Malai Kofta</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                    <p class="menu-item-desc">Delicate hand-rolled kofta balls of potato and paneer with garden greens, set inside sweet luxury cream gravy.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Lasooni Palak Paneer</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹529</span>
+                    </div>
+                    <p class="menu-item-desc">Velvety pureed spinach temper-flamed with dynamic garlic cloves and premium software cream components.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Bhute Ka Bharta</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹499</span>
+                    </div>
+                    <p class="menu-item-desc">Sweet & tangy progressive style curry crafted from fire-roasted minced corn kernels with minimal spice adjustments.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Vegetable Makhanwala</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹499</span>
+                    </div>
+                    <p class="menu-item-desc">Melange of handpicked fresh vegetables simmered down inside a buttery smooth royal house signature gravy format.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Mushroom Keema Curry</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹539</span>
+                    </div>
+                    <p class="menu-item-desc">Finely minced forest mushrooms slow braised with unsalted white butter, spice aromatics and finished cream.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Stuffed Aloo Amritsari</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹499</span>
+                    </div>
+                    <p class="menu-item-desc">Hollowed golden potato barrels stuffed with seasoned paneer crumbles, premium cashews, peanuts and local papad crunch.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Paneer Khurchan</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹529</span>
+                    </div>
+                    <p class="menu-item-desc">Shredded artisan paneer pan-scraped with strips of sweet onions, juicy tomatoes, ginger juliennes and aromatic asafoetida.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Jeera Aloo (Indian Side)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹299</span>
+                    </div>
+                    <p class="menu-item-desc">Boiled baby potatoes tossed down generously with premium cracked cumin seeds and dry pan spices.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Kashmiri Dum Aloo</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹449</span>
+                    </div>
+                    <p class="menu-item-desc">Slow dum-cooked baby potato pairs immersed deeply inside rich spiced curd, sweet tomato glaze, and dried fenugreek leaves.</p>
+                </div>
+
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Laal Maas (Royal Rajasthani)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹699</span>
+                    </div>
+                    <p class="menu-item-desc">Tender farm mutton chunks slow slow-cooked in traditional Mathania red chili paste paste, finished with rich desi ghee.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Rogan Josh</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹560</span>
+                    </div>
+                    <p class="menu-item-desc">Classic Kashmiri bone-in mutton slow integration with standard onions, tomato reduction, and aromatic cardamoms inside desi ghee.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Tawa Mutton Seekh Masala</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹659</span>
+                    </div>
+                    <p class="menu-item-desc">Charcoal fired mutton seekh skewers sliced up and stir pan-fried with spicy tangy local ground dry masala mixes.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Vilayati Anda Mutton Keema</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹560</span>
+                    </div>
+                    <p class="menu-item-desc">Finely ground hand-pounded mutton mince processed in rich spice systems, topped masterfully with sunny-side half fried egg.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Rara Hua Meat</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹659</span>
+                    </div>
+                    <p class="menu-item-desc">A heavy dual combination of bone-in mutton select cuts cooked down with a smooth background layer of fine mutton keema mince.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Murgi Curry (Home Style)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                    <p class="menu-item-desc">Traditional bone-in chicken items cooked down within thin aromatic, high-expression tangy Indian curry base.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Matki Murg Makhani</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹579</span>
+                    </div>
+                    <p class="menu-item-desc">Tandoor roasted clay oven bone chicken sections swirled into classic sweet butter-cream tomato makhani gravies.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Handi Chicken</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹589</span>
+                    </div>
+                    <p class="menu-item-desc">Earthen pot slow-stewed chicken pieces layered in yogurt, sharp red chilies, mustard oil foundation and green cardamom hulls.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Tawa Chicken Boneless</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹609</span>
+                    </div>
+                    <p class="menu-item-desc">Boneless chicken breast elements griddle-cooked with cloves, crushed black peppercorns, fenugreek seeds and cooling yogurt base.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Chicken Do Pyaza</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹579</span>
+                    </div>
+                    <p class="menu-item-desc">Succulent chicken cubes cooked down with a heavy double-expression inclusion of translucent sweet braised onions.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Chicken Keema Masala</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹629</span>
+                    </div>
+                    <p class="menu-item-desc">Fine texture chicken machine-mince sauteed smoothly with ginger-garlic paste and fresh red tomato pulp formulas.</p>
+                </div>
+
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Dal Makhani</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹469</span>
+                    </div>
+                    <p class="menu-item-desc">Slow overnight charcoal brewed black lentils processed with dairy butter cream profiles.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Dal Tadka</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹429</span>
+                    </div>
+                    <p class="menu-item-desc">Yellow pigeon pea split wash tempered with crackled cumin seeds, dry red peppers and garlic flakes.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Tandoori Roti (Plain/Missi/Butter)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹49 / ₹79 / ₹69</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Lacha Paratha (Butter/Lal Mirchi/Pudina)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹129</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Naan (Plain / Butter / Garlic)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹109 / ₹119 / ₹140</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Luxury Bread Basket</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹999</span>
+                    </div>
+                    <p class="menu-item-desc">Assortment showcasing one structural unit of every dynamic style of bread we bake fresh.</p>
+                </div>
+            </div>
+
+            <div id="asian-curries" class="menu-category-section">
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Thai Curry Bowl - Veg</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹449</span>
+                    </div>
+                    <p class="menu-item-desc">Broccoli, baby corn, fresh carrot, lemongrass stalks, galangal ginger, and kaffir lime leaves in green coconut stew.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Vegetable Manchurian Gravy</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹379</span>
+                    </div>
+                    <p class="menu-item-desc">Deep-fried mixed vegetable base balls tossed within sharp, glossy soy-garlic Manchurian gravy systems.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Chili Paneer Gravy</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹429</span>
+                    </div>
+                    <p class="menu-item-desc">Crisp paneer dices, garlic cloves, spring onions, chopped green chillies, and bell peppers in dark soy-vinegar emulsion.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Thai Curry Bowl - Chicken</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                    <p class="menu-item-desc">Served with aromatic Steamed Rice. Contains authentic Thai curry paste, bamboo shoots, lemongrass and chicken chunks.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Thai Curry Bowl - Fish</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹599</span>
+                    </div>
+                    <p class="menu-item-desc">Delicate line-caught fish blocks poached down beautifully inside house lemongrass and galangal coconut reduction arrays.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Chili Chicken Gravy</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹449</span>
+                    </div>
+                    <p class="menu-item-desc">Batter fried chicken elements swirled around scallions, green capsicums, hot vinegar elements, and classic seasoning arrays.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Drums of Heaven Gravy</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹499</span>
+                    </div>
+                    <p class="menu-item-desc">Golden crisp chicken wings prepared with cornstarch, white pepper dust, root ginger and dark spiced soy gravy layers.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>The Soya Chaap Sizzler</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                    <p class="menu-item-desc">Combination presentation featuring stuffed chaap, spicy peri peri chaap, malai cream chaap, and green hariyali chaap options.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle veg-icon"></i>Veg Seekh Kabab Sizzler</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹599</span>
+                    </div>
+                    <p class="menu-item-desc">Sizzling hot platter containing garden fresh veg seekh skewered lines, sweet corn makai seekh, and special dilruba varieties.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Premium Chicken Sizzler</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹699</span>
+                    </div>
+                    <p class="menu-item-desc">High luxury compilation layout containing Chicken Angaari, Chicken Malai tikka, Mint chicken skew, and Saffron kebab strings.</p>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title"><i class="fa-solid fa-circle nonveg-icon"></i>Seafood Fish Sizzler</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹799</span>
+                    </div>
+                    <p class="menu-item-desc">Sizzler combination featuring local Lahori Fish fries, fine herbs Grilled Fish, green Hariyali fish, and Amritsari fish strips.</p>
+                </div>
+            </div>
+
+            <div id="beverages" class="menu-category-section">
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Pop Scotch Premium Shake</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Summer Rose & Chia Seeds</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Wild Berry Smoothie Blend</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Tiramisu Craft Shake</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Dark Chocolate Fudge Shake</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Banana Nutella Infusion</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Lotus Biscoff Thick Shake</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Blueberry Passion Fruit Cooler</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹199</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">House Cold Coffee Brew</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹179</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Premium Ice Latte Cold</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹149</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bar" class="menu-category-section">
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Chamomile Tequila Shot</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹249</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Mango Vodka Infusion</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹249</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Pan Vodka Special Shot</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹249</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Rosemary Infused Gin Shot</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹249</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Jägerbomb Shot</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹599</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Dyomore Double Booster Cocktail</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹549</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Brain Haemorrhage Classic</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹599</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Bacardi Cranberry Breezer (275ml)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹310</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Breezer Bliss Juniper & Lime</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹280</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Glass Hookah (Water Base)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹1200</span>
+                    </div>
+                </div>
+                <div class="menu-item-card">
+                    <div class="menu-item-top">
+                        <span class="menu-item-title">Glass Hookah (Liquor Base Lounge Elite)</span>
+                        <span class="menu-item-dots"></span>
+                        <span class="menu-item-price">₹2000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tax-note">* Prices listed above are exclusive of 5% Goods and Services Tax (GST). All items subject to seasonal availability.</div>
+        </div>
+    </section>
+
+    <section id="gallery" class="reveal">
+        <div class="section-header">
+            <span>Visual Pleasures</span>
+            <h2>Our Gallery</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=500" alt="Gourmet Artisanal Pizza">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=500" alt="Fresh Healthy Salad Bowls">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=500" alt="Premium Sizzling Skewers">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&q=80&w=500" alt="Luxury Breakfast Waffles">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=500" alt="Luxury Dining Setups">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&q=80&w=500" alt="Signature Sweet Pastries">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&q=80&w=500" alt="Gourmet Platted Main Course">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=500" alt="Craft Cocktails and Mocktails">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightboxImg" src="" alt="Enlarged view">
+    </div>
+
+    <section id="reviews" class="reveal">
+        <div class="section-header">
+            <span>Guest Experiences</span>
+            <h2>Guest Reviews</h2>
+        </div>
+        <div class="reviews-wrapper">
+            <div class="review-carousel" id="reviewCarousel">
+                
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Excellent service and food, great atmosphere and ambiance."</p>
+                    <span class="review-author">Verified Guest</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"This is the best place in the town. Our go-to place. Food is great. The quantity and quality is all worth it. Pricing can be a bit high but the atmosphere and aesthetic is all worth it."</p>
+                    <span class="review-author">Shreyanshi Saxena</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"The Soya Chaap sizzlers and premium mocktails are exceptional. Moradabad long awaited a dark luxury space like this."</p>
+                    <span class="review-author">Rohan Malhotra</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user-graduate"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Flawless hospitality. The Mushroom Quesadillas are incredibly rich and the service execution is swift."</p>
+                    <span class="review-author">Ananya Sharma</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Absolutely love their Tiramisu craft thick shakes and ambient lighting schemes. A perfect family dinner spot."</p>
+                    <span class="review-author">Dr. Alok Verma</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user-doctor"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"The Laal Maas and fine garlic naan selections are top tier. Truly an immersive fine dining restro bar experience."</p>
+                    <span class="review-author">Vikram Singh</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Brilliant architecture and premium presentation. Their signature fish & chips are incredibly fresh."</p>
+                    <span class="review-author">Meenakshi Joshi</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Every corner is highly instagrammable. The fusion infusions and fast hospitality make it our weekly corporate meetup hotspot."</p>
+                    <span class="review-author">Siddharth Kapoor</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Amazing artisanal pastry selections. The dark chocolate profiles are unparalleled in Moradabad region."</p>
+                    <span class="review-author">Ritika Saxena</span>
+                </div>
+
+                <div class="review-slide">
+                    <div class="review-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Stunning bar layout and craft short mixes. Highly recommend the Chamomile Tequila pairings."</p>
+                    <span class="review-author">Kunal Grover</span>
+                </div>
+
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="reveal">
+        <div class="section-header">
+            <span>Plan Your Visit</span>
+            <h2>Contact & Reservations</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="info-panel">
+                <div class="info-block">
+                    <h4>Our Location</h4>
+                    <p>HC 14, Ashiyana Colony, Tilokpur,<br>Ram Ganga Vihar Phase 2, Moradabad,<br>Uttar Pradesh 244105</p>
+                </div>
+                <div class="info-block">
+                    <h4>Opening Hours</h4>
+                    <p>Everyday: 12:00 PM – 12:00 AM</p>
+                </div>
+                <div class="info-block">
+                    <h4>Direct Phone Line</h4>
+                    <p class="gold-text" style="font-size: 1.3rem; font-weight:600; margin-top:5px;">07060193634</p>
+                </div>
+                <div style="margin-top: 20px;">
+                    <a href="tel:07060193634" class="btn btn-primary"><i class="fa-solid fa-phone" style="margin-right: 10px;"></i> Call Now to Reserve</a>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.562058852336!2d78.7885063!3d28.8521743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390afb73afccaa13%3A0xe54e19572b9a7c36!2sRam%20Ganga%20Vihar%2C%20Moradabad%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3 class="serif gold-text">DYOMORE</h3>
+                <p>An intricate culinary intersection of craft baking, modern multi-cuisine cooking frameworks, and elite high-lounge mixology infrastructure setup.</p>
+                <a href="https://www.instagram.com/dyomore_moradabad/?hl=en" target="_blank" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Hours</h4>
+                <p>Monday - Sunday</p>
+                <p class="gold-text">12:00 PM - 12:00 AM</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Address</h4>
+                <p>HC 14, Ashiyana Colony, Tilokpur, Ram Ganga Vihar Phase 2, Moradabad, UP</p>
+                <p>P: 07060193634</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 DYOMORE CAFE, PATISSERIE & RESTRO BAR. All Rights Reserved. Crafted with Culinary Precision.
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // Preloader Logic Execution
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.style.opacity = '0';
+                setTimeout(() => preloader.style.display = 'none', 500);
+            }, 800);
+        });
+
+        // Sticky Navbar Functionality & Scroll Tracking
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            const backToTop = document.getElementById('backToTop');
+            
+            if (window.scrollY > 50) {
+                header.classList.add('sticky');
+            } else {
+                header.classList.remove('sticky');
+            }
+
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+
+            // High-Performance Active Navigation Line Switching
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            let currentSectionId = '';
+
+            sections.forEach(sec => {
+                const sectionTop = sec.offsetTop;
+                if (window.scrollY >= sectionTop - 150) {
+                    currentSectionId = sec.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSectionId}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Mobile Hamburger Nav Menu Toggle System
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.innerHTML = navMenu.classList.contains('active') ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+            });
+        });
+
+        // Menu Tab Filtering Mechanism
+        function filterMenu(categoryId) {
+            const sections = document.querySelectorAll('.menu-category-section');
+            const buttons = document.querySelectorAll('.tab-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            event.target.classList.add('active');
+            document.getElementById(categoryId).classList.add('active');
+        }
+
+        // Custom Lightbox Gallery Core Logic
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+
+        function openLightbox(element) {
+            const src = element.querySelector('img').src;
+            lightboxImg.src = src;
+            lightbox.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // High-Quality Review Slider Carousel Logic Array
+        const carousel = document.getElementById('reviewCarousel');
+        const slides = document.querySelectorAll('.review-slide');
+        const dotsContainer = document.getElementById('carouselDots');
+        let currentSlideIndex = 0;
+
+        // Auto generation of layout control dots based on exact DOM node counts
+        slides.forEach((_, idx) => {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if (idx === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(idx));
+            dotsContainer.appendChild(dot);
+        });
+
+        const dots = document.querySelectorAll('.dot');
+
+        function goToSlide(index) {
+            currentSlideIndex = index;
+            carousel.style.transform = `translateX(-${index * 100}%)`;
+            dots.forEach(d => d.classList.remove('active'));
+            dots[index].classList.add('active');
+        }
+
+        // Automatic seamless carousel loop iteration
+        setInterval(() => {
+            currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+            goToSlide(currentSlideIndex);
+        }, 6000);
+
+        // Native Scroll-Reveal Animation Engine Logic
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOnScroll = () => {
+            revealElements.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                if (elementTop < windowHeight - 100) {
+                    el.classList.add('active');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll); // Initial safety execution check
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
